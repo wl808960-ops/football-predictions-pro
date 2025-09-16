@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>لوحة المدير</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>⚽ لوحة المدير</h1>
+<nav>
+<a href="index.html">الرئيسية</a>
+<a href="predictions.html">توقعات المشاركين</a>
+<a href="results.html">كشف النتائج اليومية</a>
+<a href="ranking.html">جدول المسابقة</a>
+</nav>
+</header>
+<main>
+<h2>إدارة المباريات والتوقعات</h2>
+<section>
+<h3>إضافة مباراة جديدة</h3>
+<form id="addMatchForm">
+<input type="text" id="homeTeam" placeholder="الفريق المضيف" required>
+<input type="text" id="awayTeam" placeholder="الفريق الضيف" required>
+<input type="datetime-local" id="matchDate" placeholder="تاريخ المباراة" required>
+<input type="datetime-local" id="matchDeadline" placeholder="آخر وقت للتوقع" required>
+<button type="submit">أضف المباراة</button>
+</form>
+</section>
+<section>
+<h3>خصم نقاط</h3>
+<form id="deductPointsForm">
+<input type="text" id="playerName" placeholder="اسم اللاعب" required>
+<input type="number" id="pointsDeduct" placeholder="عدد النقاط المراد خصمها" required>
+<input type="text" id="deductReason" placeholder="سبب الخصم" required>
+<button type="submit">خصم النقاط</button>
+</form>
+</section>
+<section>
+<h3>المباريات الحالية</h3>
+<div id="matchesAdminList"></div>
+</section>
+<script src="script.js"></script>
+<script>
+displayAdminPage();
+</script>
+</main>
+</body>
+</html>

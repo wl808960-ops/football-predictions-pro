@@ -1,0 +1,9 @@
+body {margin:0;font-family:Cairo,sans-serif;background:#f4f4f4;color:#222;}
+header {background:#1a1a1a;color:#fff;padding:15px 0;text-align:center;}
+header nav a {color:#fff;text-decoration:none;margin:0 10px;font-weight:500;}
+header nav a:hover {color:#f39c12;}
+main {width:90%;margin:20px auto;}
+form input, form button {padding:10px;margin:5px 0;border-radius:5px;border:1px solid #ccc;}
+form button {background:#f39c12;color:#fff;border:none;cursor:pointer;}
+form button:hover {background:#e67e22;}
+div#matchesList div, div#dailyResultsList div, div#rankingList div, div#matchesAdminList div {background:#fff;padding:10px;margin-bottom:8px;border-radius:5px;box-shadow:0 2px 5px rgba(0,0,0,0.1);}
